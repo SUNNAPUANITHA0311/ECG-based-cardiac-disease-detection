@@ -1,0 +1,73 @@
+# General Heart Health Reference
+
+## 1. What Does the Heart Do?
+
+The heart is a muscular organ that pumps blood throughout the body. Blood carries oxygen and nutrients to tissues. The heart has four chambers: two atria and two ventricles. Electrical signals coordinate the heartbeat.
+
+## 2. Common Heart Conditions
+
+### Coronary Artery Disease
+
+Coronary artery disease occurs when the blood vessels supplying the heart muscle become narrowed or blocked. Reduced blood flow can cause chest discomfort and may lead to a heart attack.
+
+### Heart Attack
+
+A heart attack, also called myocardial infarction, occurs when blood flow to part of the heart muscle is severely reduced or blocked, causing injury to the heart muscle. Symptoms can include chest discomfort, shortness of breath, sweating, nausea, or discomfort in the arm, back, neck, or jaw. Symptoms vary, and some people have less typical symptoms.
+
+### Arrhythmia
+
+An arrhythmia is an abnormal heart rhythm. The heartbeat may be too fast, too slow, or irregular. Some arrhythmias cause palpitations, dizziness, fainting, or shortness of breath. Others may cause few noticeable symptoms.
+
+### Heart Failure
+
+Heart failure occurs when the heart cannot pump blood or fill with blood adequately to meet the body's needs. Possible symptoms include breathlessness, fatigue, and swelling in the legs or feet. It does not mean that the heart has stopped beating.
+
+### Hypertension
+
+Hypertension, or high blood pressure, means that the pressure of blood against artery walls remains higher than recommended. It often has no obvious symptoms but can increase the risk of heart disease, stroke, and kidney disease.
+
+## 3. Common Symptoms
+
+Possible symptoms associated with heart conditions include chest discomfort, shortness of breath, palpitations, unusual fatigue, dizziness, fainting, and swelling in the legs or feet. These symptoms can also have causes unrelated to the heart. A healthcare professional can assess their cause.
+
+## 4. Heart Disease Risk Factors
+
+Risk factors can include high blood pressure, high cholesterol, diabetes, smoking, physical inactivity, an unhealthy diet, excess body weight, increasing age, and family history. Some risk factors can be modified through lifestyle changes or medical care, while others cannot.
+
+## 5. Common Cardiac Tests
+
+### Electrocardiogram (ECG or EKG)
+
+An ECG records the electrical activity of the heart. It can help identify rhythm abnormalities and patterns that may suggest certain cardiac conditions. An ECG alone cannot detect every heart problem or confirm every diagnosis.
+
+### Echocardiogram
+
+An echocardiogram uses ultrasound to create images of the heart. It can help clinicians assess heart structure, pumping function, and valve function.
+
+### Blood Tests
+
+Blood tests may help assess cholesterol, blood glucose, and other health indicators. Specific tests, such as cardiac troponin, can help clinicians evaluate possible heart muscle injury.
+
+### Other Investigations
+
+Depending on symptoms and clinical findings, a healthcare professional may recommend additional tests, such as exercise testing, ambulatory rhythm monitoring, or coronary imaging.
+
+## 6. General Heart Health and Prevention
+
+Heart health can be supported by regular physical activity appropriate to a person's health, a balanced diet, avoiding tobacco, adequate sleep, and management of blood pressure, cholesterol, and diabetes. Individual recommendations depend on medical history and risk factors.
+
+## 7. Treatment Information
+
+Treatment depends on the specific condition, its severity, and the person's overall health. It may include lifestyle changes, prescribed medicines, procedures, or surgery. Only a qualified healthcare professional can recommend an appropriate treatment plan for an individual.
+
+People should not start, stop, or change prescribed heart medicines based solely on information from a chatbot.
+
+## 8. Emergency Warning
+
+Possible heart attack symptoms include chest pressure or discomfort, shortness of breath, cold sweating, nausea, or discomfort in the arm, back, neck, or jaw. Symptoms can vary.
+
+If someone may be having a heart attack, seek emergency medical care immediately. Do not wait for a chatbot response or an ECG model prediction.
+
+## 9. Important Limitations
+
+This document provides general educational information and is not a complete medical reference. A chatbot's response is not a medical diagnosis and must not replace assessment by a qualified healthcare professional. Symptoms and test results should be interpreted in their clinical context.

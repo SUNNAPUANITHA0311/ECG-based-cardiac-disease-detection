@@ -1,0 +1,90 @@
+# AHA/ACCF/HRS Recommendations for the Standardization and Interpretation of the Electrocardiogram
+# Source: Journal of the American College of Cardiology (JACC) & Circulation, 2009-2018
+# Authors: Rautaharju PM, Surawicz B, Gettes LS, Mason JW, Childers R, Deal BJ, et al.
+# DOI: 10.1016/j.jacc.2008.12.013 | 10.1161/CIRCULATIONAHA.108.191095
+
+## Section 1: Conduction Disturbances (CD)
+Conduction disturbances result from structural impairment or functional refractory delays within the specialized cardiac conduction system, comprising the sinoatrial node, atrioventricular (AV) node, His bundle, right and left bundle branches, and terminal Purkinje arborizations.
+
+Diagnostic Criteria for Complete Right Bundle Branch Block (CRBBB):
+1. QRS duration greater than or equal to 120 ms in adults.
+2. Broad, notched R' wave (rsR', rSR', or wide notched R) in leads V1 and/or V2.
+3. Slurred, wide S wave of duration greater than R wave duration in lateral leads I, aVL, V5, and V6.
+4. Normal intrinsicoid deflection time in leads V5 and V6, but delayed in V1 (>50 ms).
+
+Diagnostic Criteria for Complete Left Bundle Branch Block (CLBBB):
+1. QRS duration greater than or equal to 120 ms in adults.
+2. Broad, notched, or slurred R waves in leads I, aVL, V5, and V6, with absence of normal septal Q waves.
+3. Broad, deep, predominantly negative QS or rS complexes in leads V1 and V2.
+4. Prolonged intrinsicoid deflection time in leads V5 and V6 (>60 ms).
+5. Secondary ST-T wave changes oriented opposite (discordant) to the primary QRS vector.
+
+Clinical Relevance of Conduction Delay:
+Conduction disturbances can be isolated benign degenerative findings (Lev-Lenegre disease) or can indicate severe ischemic heart disease, cardiomyopathy, or acute myocarditis. New-onset LBBB in the presence of chest pain must be evaluated emergently as a potential ST-elevation myocardial infarction equivalent.
+
+---
+
+## Section 2: Ventricular Hypertrophy (HYP)
+Ventricular hypertrophy represents pathological or compensatory thickening of the myocardial wall in response to chronic pressure overload (e.g., systemic hypertension, aortic stenosis) or volume overload (e.g., valvular regurgitation, dilated cardiomyopathy).
+
+Diagnostic Criteria for Left Ventricular Hypertrophy (LVH):
+1. Sokolow-Lyon Voltage Criterion:
+   Amplitude of S wave in lead V1 plus amplitude of R wave in lead V5 or V6 is greater than or equal to 3.5 mV (35 mm on standard 10 mm/mV calibration).
+2. Cornell Voltage Criteria:
+   R wave in lead aVL plus S wave in lead V3 greater than 2.8 mV (28 mm) in men, or greater than 2.0 mV (20 mm) in women.
+3. Supporting Morphological Findings:
+   - Left axis deviation (-30 degrees to -90 degrees).
+   - Prolonged intrinsicoid deflection in V5/V6 (>50 ms).
+   - Secondary repolarization abnormality (strain pattern) manifested by downsloping ST-segment depression and asymmetric T-wave inversion in lateral leads (I, aVL, V5, V6).
+
+Diagnostic Criteria for Right Ventricular Hypertrophy (RVH):
+1. Tall R wave in lead V1: R/S ratio in V1 greater than 1.0.
+2. Deep S wave in lead V6: R/S ratio in V6 less than 1.0.
+3. Right axis deviation (+90 degrees to +180 degrees).
+4. Secondary ST-T strain pattern in right precordial leads (V1-V3).
+
+---
+
+## Section 3: Myocardial Infarction and Acute Ischemia (MI)
+Myocardial infarction occurs when coronary artery blood flow is acutely obstructed, precipitating irreversible myocardial necrosis. ECG manifestation evolves through hyperacute, acute injury, evolving, and chronic scar phases.
+
+Pathophysiology of Waveform Alterations:
+1. Hyperacute T waves: Symmetrical, tall, broad-based T waves appear within minutes of total coronary occlusion.
+2. ST-Segment Elevation (Current of Injury): Epicardial or transmural ischemia creates a diastolic/systolic voltage gradient between normal and ischemic myocardium, shifting the J-point away from the isoelectric baseline.
+3. Pathological Q Waves (Myocardial Necrosis):
+   - Q wave duration greater than or equal to 30-40 ms (0.03-0.04 s).
+   - Q wave depth greater than 25% of the ensuing R wave amplitude, or greater than 0.1 mV in contiguous anatomical leads.
+   - Reflects the electrical void of non-depolarizing, dead myocardium allowing the electrode to view the opposite ventricular cavity.
+
+Contiguous Lead Localization:
+- Inferior Wall MI: Leads II, III, and aVF (Right Coronary Artery or Left Circumflex Artery).
+- Anteroseptal MI: Leads V1, V2, V3 (Left Anterior Descending Artery).
+- Anterior / Apical MI: Leads V3, V4 (LAD diagonal branches).
+- Lateral Wall MI: Leads I, aVL, V5, V6 (Circumflex or diagonal LAD).
+- Posterior MI: Reciprocal horizontal ST depression and tall R waves in V1-V2.
+
+---
+
+## Section 4: ST-Segment and T-Wave (STTC) Abnormalities
+ST-segment and T-wave changes reflect abnormalities in ventricular repolarization (Phase 2 and Phase 3 of the cardiac action potential).
+
+Classifications of ST-T Abnormalities:
+1. Primary Repolarization Abnormalities:
+   Result from intrinsic alterations in myocardial cellular membrane properties, most commonly acute or chronic myocardial ischemia, electrolyte disturbances, or toxic drug effects.
+   - Ischemic ST depression: Horizontal or downsloping ST-segment depression greater than or equal to 0.05 mV (0.5 mm) below the PR segment at 80 ms after the J-point.
+   - Symmetrical, pointed T-wave inversions (Wellens' syndrome pattern).
+2. Secondary Repolarization Abnormalities:
+   Result secondary to altered ventricular depolarization sequence, such as seen in bundle branch blocks, ventricular hypertrophy, or pre-excitation (WPW pattern).
+3. Non-Specific ST-T Changes:
+   Subtle ST flattening, minor depressions (<0.5 mm), or low-amplitude T waves without clear anatomical distribution. Causes include hyperventilation, anxiety, postural changes, subclinical hypokalemia, or autonomic influence.
+
+---
+
+## Section 5: Normal Physiological Electrocardiogram (NORM)
+Standard Normal Waveform Criteria:
+1. Rate and Rhythm: Sinus rhythm with regular P waves preceding each QRS complex, rate 60 to 100 bpm.
+2. PR Interval: 120 ms to 200 ms (3 to 5 small squares), reflecting normal AV nodal conduction time.
+3. QRS Duration: Narrow, 60 ms to 100 ms (<110 ms), confirming rapid synchronous ventricular activation via the His-Purkinje network.
+4. Mean Frontal QRS Axis: Normal axis between -30 degrees and +90 degrees.
+5. ST Segment: Isoelectric (level with PR baseline). Early repolarization pattern with concave ST elevation < 1-2 mm in precordial leads is a benign normal variant in young healthy individuals.
+6. T Wave: Upright in leads I, II, V3-V6; inverted in aVR; variable in III, aVL, V1.

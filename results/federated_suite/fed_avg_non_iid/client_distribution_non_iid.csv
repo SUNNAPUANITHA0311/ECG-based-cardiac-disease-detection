@@ -1,0 +1,6 @@
+Client_ID,Total_Samples,CD_count,CD_pct,HYP_count,HYP_pct,MI_count,MI_pct,NORM_count,NORM_pct,STTC_count,STTC_pct
+Simulated_Site_1,760,302,39.74,138,18.16,77,10.13,31,4.08,212,27.89
+Simulated_Site_2,1071,81,7.56,284,26.52,5,0.47,208,19.42,493,46.03
+Simulated_Site_3,1374,620,45.12,99,7.21,92,6.7,549,39.96,14,1.02
+Simulated_Site_4,757,12,1.59,490,64.73,3,0.4,162,21.4,90,11.89
+Simulated_Site_5,1288,4,0.31,52,4.04,865,67.16,119,9.24,248,19.25

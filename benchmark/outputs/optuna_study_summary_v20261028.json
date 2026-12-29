@@ -1,0 +1,212 @@
+{
+    "optimization_metric": "best_validation_macro_f1",
+    "dataset": "synthetic dataset",
+    "best_params": {
+        "lr": 0.00792042945010093,
+        "local_epochs": 2,
+        "num_clients": 3
+    },
+    "best_value": 1.0,
+    "trials": [
+        {
+            "number": 0,
+            "params": {
+                "lr": 0.00792042945010093,
+                "local_epochs": 2,
+                "num_clients": 3
+            },
+            "value": 1.0,
+            "state": "COMPLETE"
+        },
+        {
+            "number": 1,
+            "params": {
+                "lr": 0.0006810696667311627,
+                "local_epochs": 1,
+                "num_clients": 3
+            },
+            "value": 0.9954094950969836,
+            "state": "COMPLETE"
+        },
+        {
+            "number": 2,
+            "params": {
+                "lr": 0.0005053831758052767,
+                "local_epochs": 1,
+                "num_clients": 2
+            },
+            "value": 0.9954094950969836,
+            "state": "COMPLETE"
+        },
+        {
+            "number": 3,
+            "params": {
+                "lr": 0.0011682300509984899,
+                "local_epochs": 4,
+                "num_clients": 3
+            },
+            "value": 1.0,
+            "state": "COMPLETE"
+        },
+        {
+            "number": 4,
+            "params": {
+                "lr": 0.006387567385229812,
+                "local_epochs": 1,
+                "num_clients": 5
+            },
+            "value": 1.0,
+            "state": "COMPLETE"
+        },
+        {
+            "number": 5,
+            "params": {
+                "lr": 0.004284576234768729,
+                "local_epochs": 5,
+                "num_clients": 5
+            },
+            "value": 1.0,
+            "state": "COMPLETE"
+        },
+        {
+            "number": 6,
+            "params": {
+                "lr": 0.004234812680722021,
+                "local_epochs": 4,
+                "num_clients": 2
+            },
+            "value": 1.0,
+            "state": "COMPLETE"
+        },
+        {
+            "number": 7,
+            "params": {
+                "lr": 0.004127855913274449,
+                "local_epochs": 5,
+                "num_clients": 4
+            },
+            "value": 1.0,
+            "state": "COMPLETE"
+        },
+        {
+            "number": 8,
+            "params": {
+                "lr": 0.0028546438525043393,
+                "local_epochs": 1,
+                "num_clients": 3
+            },
+            "value": 1.0,
+            "state": "COMPLETE"
+        },
+        {
+            "number": 9,
+            "params": {
+                "lr": 0.00013810218086177637,
+                "local_epochs": 1,
+                "num_clients": 2
+            },
+            "value": 0.9833598665438622,
+            "state": "COMPLETE"
+        },
+        {
+            "number": 10,
+            "params": {
+                "lr": 0.0007345471645820635,
+                "local_epochs": 3,
+                "num_clients": 5
+            },
+            "value": 1.0,
+            "state": "COMPLETE"
+        },
+        {
+            "number": 11,
+            "params": {
+                "lr": 0.0006773719125882674,
+                "local_epochs": 4,
+                "num_clients": 3
+            },
+            "value": 1.0,
+            "state": "COMPLETE"
+        },
+        {
+            "number": 12,
+            "params": {
+                "lr": 0.00016233638142060524,
+                "local_epochs": 5,
+                "num_clients": 3
+            },
+            "value": 1.0,
+            "state": "COMPLETE"
+        },
+        {
+            "number": 13,
+            "params": {
+                "lr": 0.00020121896758605525,
+                "local_epochs": 3,
+                "num_clients": 3
+            },
+            "value": 0.9954094950969836,
+            "state": "COMPLETE"
+        },
+        {
+            "number": 14,
+            "params": {
+                "lr": 0.008308557819724375,
+                "local_epochs": 1,
+                "num_clients": 2
+            },
+            "value": 1.0,
+            "state": "COMPLETE"
+        },
+        {
+            "number": 15,
+            "params": {
+                "lr": 0.0019805249904731124,
+                "local_epochs": 3,
+                "num_clients": 3
+            },
+            "value": 1.0,
+            "state": "COMPLETE"
+        },
+        {
+            "number": 16,
+            "params": {
+                "lr": 0.001721964417732647,
+                "local_epochs": 5,
+                "num_clients": 2
+            },
+            "value": 1.0,
+            "state": "COMPLETE"
+        },
+        {
+            "number": 17,
+            "params": {
+                "lr": 0.0016864564805344328,
+                "local_epochs": 4,
+                "num_clients": 4
+            },
+            "value": 1.0,
+            "state": "COMPLETE"
+        },
+        {
+            "number": 18,
+            "params": {
+                "lr": 0.00393666569132307,
+                "local_epochs": 2,
+                "num_clients": 2
+            },
+            "value": 1.0,
+            "state": "COMPLETE"
+        },
+        {
+            "number": 19,
+            "params": {
+                "lr": 0.0015821330495700006,
+                "local_epochs": 3,
+                "num_clients": 4
+            },
+            "value": 1.0,
+            "state": "COMPLETE"
+        }
+    ]
+}

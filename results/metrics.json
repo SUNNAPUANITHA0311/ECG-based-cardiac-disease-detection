@@ -1,0 +1,92 @@
+{
+    "model_checkpoint": "ecg_federated_weighted_best.pth",
+    "total_test_samples": 1125,
+    "accuracy": 0.9662222222222222,
+    "macro_precision": 0.9684647302904565,
+    "macro_recall": 0.9669852752264889,
+    "macro_f1": 0.9660024604927944,
+    "weighted_precision": 0.9715481788842784,
+    "weighted_recall": 0.9662222222222222,
+    "weighted_f1": 0.9672860913282982,
+    "class_distribution": {
+        "CD": 227,
+        "HYP": 228,
+        "MI": 232,
+        "NORM": 203,
+        "STTC": 235
+    },
+    "per_class_metrics": [
+        {
+            "class": "CD",
+            "precision": 1.0,
+            "recall": 0.960352422907489,
+            "f1_score": 0.9797752808988764,
+            "support": 227
+        },
+        {
+            "class": "HYP",
+            "precision": 1.0,
+            "recall": 0.956140350877193,
+            "f1_score": 0.9775784753363229,
+            "support": 228
+        },
+        {
+            "class": "MI",
+            "precision": 1.0,
+            "recall": 0.9439655172413793,
+            "f1_score": 0.9711751662971175,
+            "support": 232
+        },
+        {
+            "class": "NORM",
+            "precision": 0.8423236514522822,
+            "recall": 1.0,
+            "f1_score": 0.9144144144144144,
+            "support": 203
+        },
+        {
+            "class": "STTC",
+            "precision": 1.0,
+            "recall": 0.9744680851063829,
+            "f1_score": 0.9870689655172413,
+            "support": 235
+        }
+    ],
+    "confusion_matrix": [
+        [
+            218,
+            0,
+            0,
+            9,
+            0
+        ],
+        [
+            0,
+            218,
+            0,
+            10,
+            0
+        ],
+        [
+            0,
+            0,
+            219,
+            13,
+            0
+        ],
+        [
+            0,
+            0,
+            0,
+            203,
+            0
+        ],
+        [
+            0,
+            0,
+            0,
+            6,
+            229
+        ]
+    ]
+}

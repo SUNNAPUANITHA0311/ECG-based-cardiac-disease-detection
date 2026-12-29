@@ -1,0 +1,39 @@
+[build-system]
+requires = ["setuptools>=61.0", "wheel"]
+build-backend = "setuptools.build_meta"
+
+[project]
+name = "ecg-federated"
+version = "0.1.0"
+description = "Federated learning benchmark for 12‑lead ECG classification"
+readme = "README.md"
+requires-python = ">=3.10"
+
+license = {text = "MIT"}
+classifiers = [
+    "Programming Language :: Python :: 3",
+    "License :: OSI Approved :: MIT License",
+    "Operating System :: OS Independent"
+]
+dependencies = [
+    "numpy",
+    "torch",
+    "scikit-learn",
+    "matplotlib",
+    "seaborn",
+    "optuna",
+    "flwr",
+    "streamlit",
+    "faiss-cpu"
+]
+[project.optional-dependencies]
+flwr = ["flwr>=1.0"]
+torch = ["torch>=2.0", "torchvision"]
+streamlit = ["streamlit"]
+faiss = ["faiss-cpu"]
+
+[project.urls]
+Homepage = "https://github.com/your-repo/ecg-federated"
+
+[project.scripts]
+ecg-federated = "ecg_federated.__main__:main"

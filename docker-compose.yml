@@ -1,0 +1,23 @@
+version: '3.8'
+services:
+  ecg_app:
+    build: .
+    ports:
+      - "8501:8501"
+    environment:
+      - STREAMLIT_SERVER_PORT=8501
+    # Default CPU-only profile
+    # To enable GPU (requires NVIDIA Docker), use the 'gpu' profile
+    profiles:
+      - cpu
+      - gpu
+    # GPU profile configuration
+    deploy:
+      resources:
+        reservations:
+          devices:
+            - capabilities: [gpu]
+    # When using the gpu profile, set runtime to nvidia
+    runtime: ${RUNTIME:-runc}
+    # Use the GPU runtime only if the 'gpu' profile is selected
+    # Example: docker compose --profile gpu up

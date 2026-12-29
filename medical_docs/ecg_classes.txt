@@ -1,0 +1,25 @@
+# ECG Classification Reference
+
+## 1. Conduction Disturbance (CD)
+
+Conduction disturbances involve abnormalities in the electrical conduction of the heart. An ECG may show changes in the timing or pattern of electrical activation. Interpretation depends on the specific conduction abnormality and the complete ECG findings.
+
+## 2. Hypertrophy (HYP)
+
+Cardiac hypertrophy refers to an increase in the size or thickness of heart muscle. Some forms, such as left ventricular hypertrophy, may produce characteristic ECG voltage or repolarization patterns. ECG findings alone do not always confirm hypertrophy.
+
+## 3. Myocardial Infarction (MI)
+
+Myocardial infarction occurs when part of the heart muscle is injured or dies because of inadequate blood supply. Depending on the timing and type of infarction, ECG findings may include ST-segment changes, T-wave changes, or pathological Q waves. A clinical diagnosis requires appropriate medical assessment and may involve additional tests.
+
+## 4. Normal ECG (NORM)
+
+A normal ECG generally shows an expected pattern of cardiac electrical activity and timing. However, a normal-looking ECG does not exclude every cardiac condition. Results should be interpreted in the context of symptoms and clinical history.
+
+## 5. ST/T Change (STTC)
+
+ST/T changes involve abnormalities in the ST segment or T wave of an ECG. These changes can have several causes, including ischemia, medication effects, electrolyte disturbances, or other cardiac and non-cardiac conditions. They are not specific to a single diagnosis.
+
+## Important Limitation
+
+An automated ECG classification model provides predictions, not definitive medical diagnoses. Predictions should be interpreted alongside the ECG tracing, clinical symptoms, medical history, and assessment by a qualified healthcare professional.

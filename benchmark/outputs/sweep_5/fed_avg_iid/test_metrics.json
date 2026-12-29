@@ -1,0 +1,110 @@
+{
+    "total_samples": 1125,
+    "accuracy": 1.0,
+    "macro_precision": 1.0,
+    "macro_recall": 1.0,
+    "macro_f1": 1.0,
+    "weighted_precision": 1.0,
+    "weighted_recall": 1.0,
+    "weighted_f1": 1.0,
+    "roc_auc_macro": 1.0,
+    "pr_auc_macro": 1.0,
+    "per_class_metrics": [
+        {
+            "class_index": 0,
+            "class_name": "CD",
+            "precision": 1.0,
+            "recall": 1.0,
+            "f1_score": 1.0,
+            "support": 227
+        },
+        {
+            "class_index": 1,
+            "class_name": "HYP",
+            "precision": 1.0,
+            "recall": 1.0,
+            "f1_score": 1.0,
+            "support": 228
+        },
+        {
+            "class_index": 2,
+            "class_name": "MI",
+            "precision": 1.0,
+            "recall": 1.0,
+            "f1_score": 1.0,
+            "support": 232
+        },
+        {
+            "class_index": 3,
+            "class_name": "NORM",
+            "precision": 1.0,
+            "recall": 1.0,
+            "f1_score": 1.0,
+            "support": 203
+        },
+        {
+            "class_index": 4,
+            "class_name": "STTC",
+            "precision": 1.0,
+            "recall": 1.0,
+            "f1_score": 1.0,
+            "support": 235
+        }
+    ],
+    "per_class_roc_auc": {
+        "CD": 1.0,
+        "HYP": 1.0,
+        "MI": 1.0,
+        "NORM": 1.0,
+        "STTC": 1.0
+    },
+    "per_class_pr_auc": {
+        "CD": 0.9999999999999999,
+        "HYP": 1.0,
+        "MI": 0.9999999999999999,
+        "NORM": 1.0,
+        "STTC": 1.0
+    },
+    "confusion_matrix": [
+        [
+            227,
+            0,
+            0,
+            0,
+            0
+        ],
+        [
+            0,
+            228,
+            0,
+            0,
+            0
+        ],
+        [
+            0,
+            0,
+            232,
+            0,
+            0
+        ],
+        [
+            0,
+            0,
+            0,
+            203,
+            0
+        ],
+        [
+            0,
+            0,
+            0,
+            0,
+            235
+        ]
+    ],
+    "experiment_name": "fed_avg_iid",
+    "strategy": "fed_avg",
+    "partition_type": "iid",
+    "best_round": 2,
+    "training_time_seconds": 419.7878940105438
+}

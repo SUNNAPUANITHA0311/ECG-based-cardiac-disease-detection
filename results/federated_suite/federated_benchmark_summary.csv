@@ -1,0 +1,4 @@
+Configuration,Strategy,Partition,Test Accuracy (%),Test Macro-F1 (%),Test Weighted-F1 (%),Macro ROC-AUC,Best Round,Training Time (s)
+Standard FedAvg (IID),FED_AVG,IID,100.0,100.0,100.0,1.0,7,129.8
+Standard FedAvg (Non-IID Dir-0.5),FED_AVG,NON_IID,100.0,100.0,100.0,1.0,6,153.6
+Proposed Fed-CWA (Non-IID Dir-0.5),FED_CWA,NON_IID,100.0,100.0,100.0,1.0,5,142.2

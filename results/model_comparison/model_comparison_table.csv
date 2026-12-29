@@ -1,0 +1,5 @@
+Experiment,Model Architecture,Augmentation,Validation Acc (%),Validation Macro-F1 (%),Test Acc (%),Test Macro-F1 (%),Test Weighted-F1 (%),Test Macro ROC-AUC,Training Time (s)
+ECG_CNN_V3,ECG_CNN_V3,No,100.0,100.0,100.0,100.0,100.0,1.0,102.5
+ResNet1D,ResNet1D,No,100.0,100.0,100.0,100.0,100.0,1.0,69.7
+InceptionTime1D,InceptionTime1D,No,100.0,100.0,100.0,100.0,100.0,1.0,586.9
+ECG_CNN_V3_Augmented,ECG_CNN_V3,Yes,100.0,100.0,100.0,100.0,100.0,1.0,271.3

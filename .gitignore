@@ -1,0 +1,24 @@
+﻿# Python & Environments
+__pycache__/
+*.py[cod]
+.pytest_cache/
+.coverage
+build/
+*.egg-info/
+.ven/
+.venv/
+.venv.venv/
+.venv_ecg/
+
+# Large ECG Dataset Arrays (regenerate via: python dataset/create_dataset.py)
+dataset/*.npy
+X_test.npy
+y_test.npy
+dataset_ptbxl/
+
+# Temporary Test Outputs
+results/temp_test_rag_eval/
+
+# OS / Editor
+.DS_Store
+Thumbs.db

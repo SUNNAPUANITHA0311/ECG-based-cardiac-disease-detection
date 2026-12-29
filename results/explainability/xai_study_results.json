@@ -1,0 +1,62 @@
+[
+    {
+        "test_sample_index": 4,
+        "true_class": "CD",
+        "predicted_class": "CD",
+        "prediction_match": true,
+        "model_confidence": 0.9884,
+        "heatmap_peak_time_sec": 1.93,
+        "salience_coverage_pct": 13.5,
+        "stability_correlation": 0.9998,
+        "is_stable": true,
+        "visualization_file": "gradcam_class_CD_sample_4.png"
+    },
+    {
+        "test_sample_index": 0,
+        "true_class": "HYP",
+        "predicted_class": "HYP",
+        "prediction_match": true,
+        "model_confidence": 0.9703,
+        "heatmap_peak_time_sec": 8.18,
+        "salience_coverage_pct": 24.8,
+        "stability_correlation": 0.9963,
+        "is_stable": true,
+        "visualization_file": "gradcam_class_HYP_sample_0.png"
+    },
+    {
+        "test_sample_index": 7,
+        "true_class": "MI",
+        "predicted_class": "MI",
+        "prediction_match": true,
+        "model_confidence": 0.9768,
+        "heatmap_peak_time_sec": 1.66,
+        "salience_coverage_pct": 45.6,
+        "stability_correlation": 0.9992,
+        "is_stable": true,
+        "visualization_file": "gradcam_class_MI_sample_7.png"
+    },
+    {
+        "test_sample_index": 20,
+        "true_class": "NORM",
+        "predicted_class": "NORM",
+        "prediction_match": true,
+        "model_confidence": 0.9782,
+        "heatmap_peak_time_sec": 2.45,
+        "salience_coverage_pct": 33.3,
+        "stability_correlation": 0.9984,
+        "is_stable": true,
+        "visualization_file": "gradcam_class_NORM_sample_20.png"
+    },
+    {
+        "test_sample_index": 1,
+        "true_class": "STTC",
+        "predicted_class": "STTC",
+        "prediction_match": true,
+        "model_confidence": 0.994,
+        "heatmap_peak_time_sec": 9.33,
+        "salience_coverage_pct": 16.5,
+        "stability_correlation": 0.9997,
+        "is_stable": true,
+        "visualization_file": "gradcam_class_STTC_sample_1.png"
+    }
+]

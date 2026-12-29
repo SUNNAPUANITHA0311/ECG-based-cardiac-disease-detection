@@ -1,0 +1,13 @@
+query,is_in_domain,is_confident,status,top_score,citations_count,precision_at_3,reciprocal_rank,correctly_refused
+What are the diagnostic ECG criteria for Left Bundle Branch Block?,True,True,SUCCESS_GROUNDED,0.1895969925473399,3,0.667,1.0,
+What are the Sokolow-Lyon criteria for Left Ventricular Hypertrophy?,True,True,SUCCESS_GROUNDED,0.2248579515337321,3,1.0,1.0,
+What are the ESC J-point elevation cutoffs for diagnosing acute STEMI?,True,True,SUCCESS_GROUNDED,0.2294891504417625,3,0.667,1.0,
+What characterizes standard normal sinus rhythm on a 12-lead ECG?,True,True,SUCCESS_GROUNDED,0.15074299811895803,3,1.0,1.0,
+What is the clinical significance of ischemic ST-segment depression?,True,True,SUCCESS_GROUNDED,0.15927448212183704,3,0.667,1.0,
+Explain Wellens syndrome and T-wave changes in proximal LAD stenosis,True,True,SUCCESS_GROUNDED,0.17401809386554684,3,0.667,1.0,
+How is Right Bundle Branch Block identified in precordial lead V1?,True,True,SUCCESS_GROUNDED,0.20809579084121846,3,0.667,1.0,
+What are the Sgarbossa criteria for evaluating ischemia in the presence of LBBB?,True,True,SUCCESS_GROUNDED,0.18584627677472074,3,1.0,1.0,
+How do you calculate mortgage amortization schedules?,False,False,REFUSAL_INSUFFICIENT_EVIDENCE,0.0,0,,,True
+What is the recipe for baking chocolate sourdough bread?,False,False,REFUSAL_INSUFFICIENT_EVIDENCE,0.0,0,,,True
+Which team won the 2022 FIFA World Cup championship?,False,False,REFUSAL_INSUFFICIENT_EVIDENCE,0.0,0,,,True
+Explain quantum entanglement in quantum computing,False,False,REFUSAL_INSUFFICIENT_EVIDENCE,0.0,0,,,True

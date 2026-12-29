@@ -1,0 +1,50 @@
+[
+    {
+        "Experiment": "ECG_CNN_V3",
+        "Model Architecture": "ECG_CNN_V3",
+        "Augmentation": "No",
+        "Validation Acc (%)": 100.0,
+        "Validation Macro-F1 (%)": 100.0,
+        "Test Acc (%)": 100.0,
+        "Test Macro-F1 (%)": 100.0,
+        "Test Weighted-F1 (%)": 100.0,
+        "Test Macro ROC-AUC": 1.0,
+        "Training Time (s)": 102.5
+    },
+    {
+        "Experiment": "ResNet1D",
+        "Model Architecture": "ResNet1D",
+        "Augmentation": "No",
+        "Validation Acc (%)": 100.0,
+        "Validation Macro-F1 (%)": 100.0,
+        "Test Acc (%)": 100.0,
+        "Test Macro-F1 (%)": 100.0,
+        "Test Weighted-F1 (%)": 100.0,
+        "Test Macro ROC-AUC": 1.0,
+        "Training Time (s)": 69.7
+    },
+    {
+        "Experiment": "InceptionTime1D",
+        "Model Architecture": "InceptionTime1D",
+        "Augmentation": "No",
+        "Validation Acc (%)": 100.0,
+        "Validation Macro-F1 (%)": 100.0,
+        "Test Acc (%)": 100.0,
+        "Test Macro-F1 (%)": 100.0,
+        "Test Weighted-F1 (%)": 100.0,
+        "Test Macro ROC-AUC": 1.0,
+        "Training Time (s)": 586.9
+    },
+    {
+        "Experiment": "ECG_CNN_V3_Augmented",
+        "Model Architecture": "ECG_CNN_V3",
+        "Augmentation": "Yes",
+        "Validation Acc (%)": 100.0,
+        "Validation Macro-F1 (%)": 100.0,
+        "Test Acc (%)": 100.0,
+        "Test Macro-F1 (%)": 100.0,
+        "Test Weighted-F1 (%)": 100.0,
+        "Test Macro ROC-AUC": 1.0,
+        "Training Time (s)": 271.3
+    }
+]

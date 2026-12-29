@@ -1,0 +1,35 @@
+[
+    {
+        "Configuration": "Standard FedAvg (IID)",
+        "Strategy": "FED_AVG",
+        "Partition": "IID",
+        "Test Accuracy (%)": 100.0,
+        "Test Macro-F1 (%)": 100.0,
+        "Test Weighted-F1 (%)": 100.0,
+        "Macro ROC-AUC": 1.0,
+        "Best Round": 7,
+        "Training Time (s)": 299.4
+    },
+    {
+        "Configuration": "Standard FedAvg (Non-IID Dir-0.5)",
+        "Strategy": "FED_AVG",
+        "Partition": "NON_IID",
+        "Test Accuracy (%)": 100.0,
+        "Test Macro-F1 (%)": 100.0,
+        "Test Weighted-F1 (%)": 100.0,
+        "Macro ROC-AUC": 1.0,
+        "Best Round": 6,
+        "Training Time (s)": 188.7
+    },
+    {
+        "Configuration": "Proposed Fed-CWA (Non-IID Dir-0.5)",
+        "Strategy": "FED_CWA",
+        "Partition": "NON_IID",
+        "Test Accuracy (%)": 100.0,
+        "Test Macro-F1 (%)": 100.0,
+        "Test Weighted-F1 (%)": 100.0,
+        "Macro ROC-AUC": 1.0,
+        "Best Round": 5,
+        "Training Time (s)": 120.2
+    }
+]

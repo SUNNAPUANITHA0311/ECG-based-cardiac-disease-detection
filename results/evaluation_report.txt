@@ -1,0 +1,44 @@
+ECG CARDIAC DISEASE CLASSIFICATION - VERIFIED EVALUATION REPORT
+=================================================================
+
+Evaluated Checkpoint: C:\Users\ani44\Downloads\ECG_Cardiac_Disease_Project_Final\ECG_Cardiac_Disease_Project\models\ecg_federated_weighted_best.pth
+Test Signals (X_test): C:\Users\ani44\Downloads\ECG_Cardiac_Disease_Project_Final\ECG_Cardiac_Disease_Project\X_test.npy (Shape: (1125, 1000, 12))
+Test Labels  (y_test): C:\Users\ani44\Downloads\ECG_Cardiac_Disease_Project_Final\ECG_Cardiac_Disease_Project\y_test.npy (Shape: (1125,))
+Total Test Samples:   1125
+
+OVERALL METRICS:
+- Test Accuracy:      96.62%
+- Macro Precision:    96.85%
+- Macro Recall:       96.70%
+- Macro F1-Score:     96.60%
+- Weighted Precision: 97.15%
+- Weighted Recall:    96.62%
+- Weighted F1-Score:  96.73%
+
+CLASS DISTRIBUTION IN TEST DATA:
+- CD   :   227 samples (20.18%)
+- HYP  :   228 samples (20.27%)
+- MI   :   232 samples (20.62%)
+- NORM :   203 samples (18.04%)
+- STTC :   235 samples (20.89%)
+
+PER-CLASS DETAILED PERFORMANCE:
+              precision    recall  f1-score   support
+
+          CD     1.0000    0.9604    0.9798       227
+         HYP     1.0000    0.9561    0.9776       228
+          MI     1.0000    0.9440    0.9712       232
+        NORM     0.8423    1.0000    0.9144       203
+        STTC     1.0000    0.9745    0.9871       235
+
+    accuracy                         0.9662      1125
+   macro avg     0.9685    0.9670    0.9660      1125
+weighted avg     0.9715    0.9662    0.9673      1125
+
+CONFUSION MATRIX:
+          CD     HYP      MI    NORM    STTC
+CD       218       0       0       9       0
+HYP        0     218       0      10       0
+MI         0       0     219      13       0
+NORM       0       0       0     203       0
+STTC       0       0       0       6     229

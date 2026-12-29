@@ -1,0 +1,61 @@
+# European Society of Cardiology (ESC) Clinical Guidelines for Management of Acute Coronary Syndromes
+# Source: European Heart Journal (2018, 2023)
+# Authors: Ibanez B, James S, Agewall S, Antunes MJ, Bucciarelli-Ducci C, Bueno H, et al.
+# DOI: 10.1093/eurheartj/ehx393 | 10.1093/eurheartj/ehad191
+
+## Section 1: Definition and Cut-Off Criteria for ST-Segment Elevation Myocardial Infarction (STEMI)
+The electrocardiographic diagnosis of acute transmural ischemia requires new ST-segment elevation measured at the J-point in at least two contiguous leads with the following anatomical cut-offs:
+1. Leads V2 and V3:
+   - Men under 40 years: J-point elevation >= 0.25 mV (2.5 mm).
+   - Men aged 40 years and older: J-point elevation >= 0.20 mV (2.0 mm).
+   - Women of any age: J-point elevation >= 0.15 mV (1.5 mm).
+2. All Other Anatomical Leads (I, II, III, aVL, aVF, V1, V4-V6):
+   - J-point elevation >= 0.10 mV (1.0 mm) in men and women.
+
+Contiguity Principle:
+Leads are anatomically contiguous when they reflect adjoining vascular regions:
+- Inferior: II, III, aVF.
+- Lateral: I, aVL, V5, V6.
+- Anterior / Septal: V1 to V4.
+- Isolated lead changes without reciprocal changes or contiguous confirmation require serial repeat ECGs within 15 to 30 minutes.
+
+---
+
+## Section 2: Non-ST-Segment Elevation Acute Coronary Syndromes (NSTE-ACS)
+ECG Manifestations in NSTE-ACS:
+1. Persistent or Transient ST-Segment Depression:
+   - Horizontal or downsloping ST-segment depression >= 0.05 mV (0.5 mm) in two contiguous leads.
+   - Downsloping ST depression correlates with severe multi-vessel or left main coronary artery disease, particularly when accompanied by ST elevation in lead aVR >= 0.1 mV.
+2. T-Wave Inversions:
+   - Symmetrical, deep T-wave inversion >= 0.2 mV (2.0 mm) in precordial leads V2-V4 suggests high-grade critical stenosis of the proximal Left Anterior Descending (LAD) coronary artery (Wellens' Syndrome, Type B).
+   - Biphasic T waves in leads V2-V3 (Wellens' Syndrome, Type A).
+3. Normal Resting ECG in Acute Coronary Syndrome:
+   - A normal ECG is recorded in 1% to 6% of patients presenting with acute myocardial infarction.
+   - Therefore, a normal ECG does not exclude ongoing acute coronary syndrome. Serial ECG monitoring and high-sensitivity cardiac troponin testing are clinically mandatory.
+
+---
+
+## Section 3: Diagnostic Pitfalls and Confounders in ECG Ischemia Evaluation
+1. Left Bundle Branch Block (LBBB):
+   - Masks classic ST-elevation due to secondary repolarization discordance.
+   - Sgarbossa's Criteria or Modified Sgarbossa Criteria (Smith rule) should be applied:
+     a) Concordant ST elevation >= 1 mm in any lead with a positive QRS (5 points).
+     b) Concordant ST depression >= 1 mm in leads V1, V2, or V3 (3 points).
+     c) Excessively discordant ST elevation >= 25% of the depth of the preceding S wave (Smith criterion).
+2. Ventricular Pacing:
+   - Right ventricular apex pacing induces a wide QRS with LBBB morphology and secondary discordant ST changes.
+3. Left Ventricular Hypertrophy (LVH):
+   - Generates prominent reciprocal voltage and asymmetric ST depression in lateral leads, which can be misclassified as acute ischemia.
+
+---
+
+## Section 4: Clinical Guidance and Escalation Protocol
+1. Acute STEMI Confirmation:
+   - Requires immediate activation of the cardiac catheterization laboratory for Primary Percutaneous Coronary Intervention (PPCI) with door-to-balloon target under 90 minutes.
+   - Prompt dual antiplatelet therapy (aspirin + P2Y12 inhibitor) and unfractionated heparin.
+2. Isolated Arrhythmia or Conduction Delay:
+   - Continuous telemetry rhythm monitoring.
+   - Cardiology consultation for electrophysiology evaluation.
+   - Assess hemodynamics and signs of hypoperfusion.
+3. Disclaimer:
+   - Automated algorithms and artificial intelligence models are adjunctive clinical decision support tools. They must never supplant expert clinical physician judgment.

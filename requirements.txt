@@ -1,0 +1,10 @@
+# Requirements for ECG-Based Cardiac Disease Prediction & RAG Assistant
+# Compatible with Python 3.9, 3.10, 3.11, 3.12 (Tested on Python 3.11)
+
+torch>=2.0.0
+numpy>=1.24.0
+pandas>=1.5.0
+scikit-learn>=1.2.0
+matplotlib>=3.7.0
+streamlit>=1.28.0
+flwr>=1.6.0
